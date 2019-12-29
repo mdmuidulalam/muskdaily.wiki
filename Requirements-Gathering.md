@@ -1,3 +1,32 @@
-# Functional Requirements
+## Functional Requirements
+
+#### Main Features
+- Task Board
+- Calendar
+- Eisenhower's Urgent/Important Matrix
+- Dashboard
+
+#### Side Features
+- Rating System
+- Targets (Daily/Weekly/Monthly)
+- Life Goals and sub-goals Progress check
+- Time audits
 
 # Non-Functional Requirements
+
+| Attribute | Requirement |
+|---|---|
+| Usability  | Very High |
+| Reliability | High |
+| Availability | High |
+| Manageability | High |
+| Data Integrity | High |
+| Security | Medium |
+| Scalability | Low |
+
+##### Resources
+
+- Availability measures the ability of a piece of equipment to be operated if needed, while reliability measures the ability of a piece of equipment to perform its intended function for a specific interval without failure. [availability-vs-reliability](https://www.onupkeep.com/answers/asset-management/availability-vs-reliability/)
+
+- 
+
