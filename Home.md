@@ -1,3 +1,3 @@
-Welcome to the muskdaily wiki!
+Welcome to the Muskdaily wiki!
 
 Muskdaily was Started Here!!!
