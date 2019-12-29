@@ -26,7 +26,5 @@
 
 ##### Resources
 
-- Availability measures the ability of a piece of equipment to be operated if needed, while reliability measures the ability of a piece of equipment to perform its intended function for a specific interval without failure. [availability-vs-reliability](https://www.onupkeep.com/answers/asset-management/availability-vs-reliability/)
-
-- 
+- Availability measures the ability of a piece of equipment to be operated if needed, while reliability measures the ability of a piece of equipment to perform its intended function for a specific interval without failure. [availability-vs-reliability](https://www.onupkeep.com/answers/asset-management/availability-vs-reliability/) 
 
