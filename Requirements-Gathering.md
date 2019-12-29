@@ -26,3 +26,7 @@
 | Availability | High |
 | Security | Medium |
 | Scalability | Low |
+
+##### Atomic Knowledges
+- Availability 
+- Reliability 
