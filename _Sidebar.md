@@ -11,7 +11,3 @@
 ##### Atomic Knowledges
 * [Availability vs Reliability](https://github.com/mdmuidulalam/muskdaily/wiki/Availability-vs-Reliability)
 * [Rest API](https://github.com/mdmuidulalam/muskdaily/wiki/Rest-API)
-
-###### Atomic Knowledge
-- Availability
-- Reliability
