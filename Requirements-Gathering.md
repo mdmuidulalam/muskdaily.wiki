@@ -16,11 +16,11 @@
 
 | Attribute | Requirement |
 |---|---|
-| Usability  | Very High |
-| Reliability | High |
-| Availability | High |
+| **Usability**  | Very High |
 | Manageability | High |
 | Data Integrity | High |
+| Reliability | High |
+| Availability | High |
 | Security | Medium |
 | Scalability | Low |
 
