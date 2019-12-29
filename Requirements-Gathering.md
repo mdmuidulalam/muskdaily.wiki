@@ -1,8 +1,8 @@
 ## Functional Requirements
 
 #### Main Features
-- Task Board
 - Calendar
+- Task Board
 - Eisenhower's Urgent/Important Matrix
 - Dashboard
 
