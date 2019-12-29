@@ -12,7 +12,7 @@
 - Life Goals and sub-goals Progress check
 - Time audits
 
-# Non-Functional Requirements
+## Non-Functional Requirements
 
 | Attribute | Requirement |
 |---|---|
