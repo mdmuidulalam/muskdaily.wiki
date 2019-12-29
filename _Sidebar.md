@@ -9,3 +9,4 @@
 ### Knowledge Base
 
 ##### Atomic Knowledges
+* [Availability vs Reliability](https://github.com/mdmuidulalam/muskdaily/wiki/Availability-vs-Reliability)
