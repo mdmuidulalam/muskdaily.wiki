@@ -1,5 +1,8 @@
 ## Functional Requirements
 
+#### Device
+- Web, Mobile App (Android & IOS) & Android Watch (Optional)
+
 #### Main Features
 - Calendar
 - Task Board
