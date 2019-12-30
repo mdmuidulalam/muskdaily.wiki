@@ -3,9 +3,9 @@
 * Non-functional Requirements
 
 #### #2 System Choice 
-- Centralized or Distribited System
+- Centralized or Distributed System
 
-#### #2 System component separation
+#### #3 System component separation
 - Separate in components with their jobs
 - Define Data Storage and Data follow
 
