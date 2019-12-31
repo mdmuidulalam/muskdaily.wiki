@@ -34,10 +34,11 @@ NoSQL Database: MongoDB
 
 ## Web Framework (React)
 - Which one choose, React vs Angular
-Both of them do the same on the head to head, I will choose to React as I like JS and React is more flexible and has low learning curve.
+Both of them do the same on the head to head, I will choose to React as I like JS and React is more flexible and has a low learning curve.
 
-## Mobile Framework
-Need to decide
+## Mobile Framework (React Native)
+React Native and Flutter, 
+Flutter's performance better than React Native. But for the smaller learning curve, I am choosing to React Native.
 
 ##### Atomic Knowledge
 - Stability of tech stack
@@ -47,3 +48,4 @@ Need to decide
 - Why use MongoDB
 - MongoDB
 - React vs Angular
+- React Native vs Flutter
