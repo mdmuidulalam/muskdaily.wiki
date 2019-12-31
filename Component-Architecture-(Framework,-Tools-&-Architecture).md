@@ -8,12 +8,12 @@ For small and low Scalability product below things need to consider when picking
 - Deployment and testing
 - Stability of tech stack
 
-Language: GoLang
+Language: **Go**
 - Minimal Syntax, Development Time will be lower
 - It will be a go learning as team factor isn't a problem here.
 - Go is Stable
 
-Framework: Gin
+Framework: **Gin**
 - The development time should be lower as a minimalistic framework and language
 - It will be a go learning as team factor isn't a problem here.
 - Need to see about Deployment and testing
@@ -28,7 +28,7 @@ NoSQL will be a good choice,
 - DataBase task centric, so relations aren't necessary. No concrete structure is needed as task centric.
 - There will be a low amount of edit and delete, create and view operation will be on the high end.
 - NoSQL also very helpful for rapid development.
-NoSQL Database: MongoDB
+NoSQL Database: **MongoDB**
 
 # Frontend Framework
 
