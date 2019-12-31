@@ -2,7 +2,7 @@
 ### Home
 ### Technical Analysis
 
-##### Initial Architectural Decision
+##### Initial Architectural Decisions
 * [Design Approach](https://github.com/mdmuidulalam/muskdaily/wiki/Design-Approach)
 * [Requirements Gathering](https://github.com/mdmuidulalam/muskdaily/wiki/Requirements-Gathering)
 * [System Choice & System Component Separation](https://github.com/mdmuidulalam/muskdaily/wiki/System-Choice-&-System-component-separation)
