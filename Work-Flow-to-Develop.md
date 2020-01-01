@@ -11,8 +11,11 @@ There is two well-known workflow process Scrum and Kanban.
 
 ### Git Flow
 Will follow the standard git-flow,
-![Git Flow](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiymOmyweHmAhVR63MBHUwYD6cQjRx6BAgBEAQ&url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fframework%2Fdevops%2Fgitflow-branch-workflow&psig=AOvVaw0hG7HZx2dCjTQyQhjloM0i&ust=1577937486733594)
-
+- Master branch
+- Develop branch
+- HotFix branch (For now won't use)
+- Release branch (For now won't use)
+(Will keep a history for master and develop branch version wise)
 
 #### Atomic Knowledge
 - Scrum vs Kanban
