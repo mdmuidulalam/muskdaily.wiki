@@ -15,6 +15,7 @@ Will follow the standard git-flow,
 - Develop branch
 - HotFix branch (For now won't use)
 - Release branch (For now won't use)
+
 (Will keep a history for master and develop branch version wise)
 
 #### Atomic Knowledge
