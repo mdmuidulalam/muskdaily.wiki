@@ -9,7 +9,7 @@
 * [Component Architecture (Framework, Tools & Architecture)](https://github.com/mdmuidulalam/muskdaily/wiki/Component-Architecture-(Framework,-Tools-&-Architecture))
 
 #### Work Flow Analysis
-* [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-flow-to-Develop)
+* [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
 
 ### Knowledge Base
 
