@@ -42,8 +42,7 @@ Flutter's performance better than React Native. But for the smaller learning cur
 
 ##### Atomic Knowledge
 - Stability of tech stack
-- Go
-- Gin
+- Go & Gin
 - NoSQL vs SQL
 - Why use MongoDB
 - MongoDB
