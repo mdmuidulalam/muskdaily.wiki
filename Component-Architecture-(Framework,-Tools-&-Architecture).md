@@ -20,7 +20,7 @@ Framework: **Gin**
 - Gin is stable
 
 ### Backend Architecture
-We will use simple 3-tier architecture
+We will use simple 3-tier architecture and follow rest API architectural Constraints
 
 # Data Storage
 First, need to choose NoSQL or SQL
