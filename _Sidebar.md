@@ -7,6 +7,7 @@
 * [Requirements Gathering](https://github.com/mdmuidulalam/muskdaily/wiki/Requirements-Gathering)
 * [System Choice & System Component Separation](https://github.com/mdmuidulalam/muskdaily/wiki/System-Choice-&-System-component-separation)
 * [Component Architecture (Framework, Tools & Architecture)](https://github.com/mdmuidulalam/muskdaily/wiki/Component-Architecture-(Framework,-Tools-&-Architecture))
+* [Coding Design and Conventions](https://github.com/mdmuidulalam/muskdaily/wiki/Coding-Design-and-Conventions)
 
 #### Work Flow Analysis
 * [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
