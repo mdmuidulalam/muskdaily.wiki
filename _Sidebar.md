@@ -18,3 +18,4 @@
 * [Availability vs Reliability](https://github.com/mdmuidulalam/muskdaily/wiki/Availability-vs-Reliability)
 * [Rest API](https://github.com/mdmuidulalam/muskdaily/wiki/Rest-API)
 * [Go & Gin Studies](https://github.com/mdmuidulalam/muskdaily/wiki/Go-&-Gin-Studies)
+* [SOLID](https://github.com/mdmuidulalam/muskdaily/wiki/SOLID)
