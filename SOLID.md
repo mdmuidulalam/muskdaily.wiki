@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 It is a combination of 5 design principles.
 
 # Single Responsibility Principle (SRP)
