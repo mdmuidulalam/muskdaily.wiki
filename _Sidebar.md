@@ -1,6 +1,4 @@
-
-### Home
-### Technical Analysis
+# Technical Analysis
 
 ##### Initial Architectural Decisions
 * [Design Approach](https://github.com/mdmuidulalam/muskdaily/wiki/Design-Approach)
@@ -12,7 +10,7 @@
 #### Work Flow Analysis
 * [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
 
-### Knowledge Base
+# Knowledge Base
 
 ##### Atomic Knowledges
 * [Availability vs Reliability](https://github.com/mdmuidulalam/muskdaily/wiki/Availability-vs-Reliability)
