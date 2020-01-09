@@ -1,18 +1,18 @@
 # Technical Analysis
 
-##### Initial Architectural Decisions
+## Initial Architectural Decisions
 * [Design Approach](https://github.com/mdmuidulalam/muskdaily/wiki/Design-Approach)
 * [Requirements Gathering](https://github.com/mdmuidulalam/muskdaily/wiki/Requirements-Gathering)
 * [System Choice & System Component Separation](https://github.com/mdmuidulalam/muskdaily/wiki/System-Choice-&-System-component-separation)
 * [Component Architecture (Framework, Tools & Architecture)](https://github.com/mdmuidulalam/muskdaily/wiki/Component-Architecture-(Framework,-Tools-&-Architecture))
 * [Coding Design and Conventions](https://github.com/mdmuidulalam/muskdaily/wiki/Coding-Design-and-Conventions)
 
-#### Work Flow Analysis
+## Work Flow Analysis
 * [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
 
 # Knowledge Base
 
-##### Atomic Knowledges
+## Atomic Knowledges
 * [Availability vs Reliability](https://github.com/mdmuidulalam/muskdaily/wiki/Availability-vs-Reliability)
 * [Rest API](https://github.com/mdmuidulalam/muskdaily/wiki/Rest-API)
 * [SOLID](https://github.com/mdmuidulalam/muskdaily/wiki/SOLID)
