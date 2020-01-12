@@ -17,3 +17,23 @@
  3. 406: An account already exists with the given email.
  4. 400: The server cannot or will not process the request due to an apparent client error
 
+**2.** **_/account/activate_**
+
+* **Job:** It will activate the account if proper code is provided. The code will be sent to user through email.
+* **Constraints:**
+ 1. The code can be used once.
+* **Method:** Post
+* **Authentication:** Not needed
+* **Post-Data Format:** `{
+        Email          string,
+	ActivationCode string
+}`
+* **Status Code Description:**
+ 1. 200: The account is activated.
+ 2. 401: Wrong activation code is given.
+ 3. 409: The account is already activated.
+ 4. 406: The account is not registered yet.
+ 5. 400: The server cannot or will not process the request due to an apparent client error
+
+
+
