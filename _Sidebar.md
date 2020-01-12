@@ -11,7 +11,7 @@
 * [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
 
 ## API Documentation
-*[Account API Documentation](https://github.com/mdmuidulalam/muskdaily/wiki/Account-API-Documentation)
+* [Account API Documentation](https://github.com/mdmuidulalam/muskdaily/wiki/Account-API-Documentation)
 
 # Knowledge Base
 
