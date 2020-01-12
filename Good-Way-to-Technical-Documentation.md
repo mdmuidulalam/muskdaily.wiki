@@ -1,1 +1,1 @@
-Good Way to Technical Documentation
+[A resource to follow](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/)
