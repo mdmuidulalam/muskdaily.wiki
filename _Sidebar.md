@@ -15,7 +15,7 @@
 
 ## UX Design Analysis
 * [UX Design and Best Practices](https://github.com/mdmuidulalam/muskdaily/wiki/UX-design-and-Best-Practices)
-* [Basic UX Design Information](https://github.com/mdmuidulalam/muskdaily/wiki/Basic-UX-Design-Information)
+* [Basic UX Design Directives](https://github.com/mdmuidulalam/muskdaily/wiki/Basic-UX-Design-Directives)
 
 # Knowledge Base
 
