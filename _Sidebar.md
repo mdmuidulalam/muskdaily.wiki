@@ -1,3 +1,5 @@
+# Environment Setup
+
 # Technical Analysis
 
 ## Initial Architectural Decisions
@@ -7,8 +9,7 @@
 * [Component Architecture (Framework, Tools & Architecture)](https://github.com/mdmuidulalam/muskdaily/wiki/Component-Architecture-(Framework,-Tools-&-Architecture))
 * [Coding Design and Conventions](https://github.com/mdmuidulalam/muskdaily/wiki/Coding-Design-and-Conventions)
 
-## Work Flow Analysis
-* [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
+
 
 ## API Documentation
 * [Account API Documentation](https://github.com/mdmuidulalam/muskdaily/wiki/Account-API-Documentation)
@@ -16,6 +17,9 @@
 ## UX Design Analysis
 * [UX Design and Best Practices](https://github.com/mdmuidulalam/muskdaily/wiki/UX-design-and-Best-Practices)
 * [Basic UX Design Directives](https://github.com/mdmuidulalam/muskdaily/wiki/Basic-UX-Design-Directives)
+
+# Work Flow Analysis
+* [Work Flow to Develop](https://github.com/mdmuidulalam/muskdaily/wiki/Work-Flow-to-Develop)
 
 # Knowledge Base
 
