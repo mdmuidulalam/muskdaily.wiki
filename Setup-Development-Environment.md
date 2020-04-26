@@ -21,7 +21,7 @@ As our architecture is simple rest API style architecture. So, we have to set up
 4. Now, if we access '/swagger/index.html', we can see the Api documentation. 
 
 # MongoDB Setup 
-1. Install MongoDB Community Server (Version: 4.2.5)
+1. Install MongoDB Community Server (Version: 4.2.6)
 2. Start MongoDB (Normally it starts itself)
 3. Setup mongodb in backend.
 
