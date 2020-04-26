@@ -5,7 +5,7 @@ As our architecture is simple rest API style architecture. So, we have to set up
 3. Install npm (Recommended version: 6.13.4)
 4. In windows, set the environment variable to get node and npm accessible from any location of the computer.
 5. Now go to the project directory and run ```npm install``` in terminal. It will download all the dependencies.
-6. At last, run ``` npm start``` in terminal. Wala, A react site will be created in localhost port: 3000. It will be accessible by http://localhost:3000/ 
+6. At last, run ``` npm start``` in terminal. Wala, A react site will be created in localhost port: 3000. It will be accessible by http://localhost:5000/ 
 
 # Back-end Setup
 1. Clone the develop branch of [muskdailyapi repo](https://github.com/mdmuidulalam/muskdailyapi/tree/develop)
