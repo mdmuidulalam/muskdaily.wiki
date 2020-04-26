@@ -9,7 +9,7 @@ As our architecture is simple rest API style architecture. So, we have to set up
 
 # Back-end Setup
 1. Clone the develop branch of [muskdailyapi repo](https://github.com/mdmuidulalam/muskdailyapi/tree/develop)
-2. Install [go](https://golang.org/doc/install)(Version: 1.14.1)
+2. Install [go](https://golang.org/doc/install)(Tested Version: 1.14.2)
 3. Setup go path so that go is accessible from local work space.
 4. Install [GCC](http://mingw.org/wiki/Install_MinGW).
 5. Run ```go run main.go``` command on root directory. Api should be up and running on ```http://localhost:3000/```.
