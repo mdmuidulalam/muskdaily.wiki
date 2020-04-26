@@ -17,7 +17,7 @@ As our architecture is simple rest API style architecture. So, we have to set up
 # API Documentation
 1. API documentation should be done with Back-end Setup.
 2. We have used [swaggo](https://github.com/swaggo/swag#api-operation) for documentation. So, formating and other related information are described in [swaggo](https://github.com/swaggo/swag#api-operation).
-3. After changing documentation comment need to run ```swag init``. Then run the back-end application.
+3. After changing documentation comment need to run ```swag init```. Then run the back-end application.
 4. Now, if we access '/swagger/index.html', we can see the Api documentation. 
 
 # MongoDB Setup 
